@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio"
+version = "0.1.0"
+description = "Shared utilities for portfolio services"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core",
+    "langchain-openai",
+    "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+include = ["core*"]
